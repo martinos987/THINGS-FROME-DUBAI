@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Things from Dubai — брендовая одежда из Дубая</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: #050505;
+            color: #f5f5f5;
+            line-height: 1.5;
+        }
+        a { color: inherit; text-decoration: none; }
+        .container {
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            background: #000;
+            border-bottom: 1px solid #262626;
+            z-index: 10;
+        }
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 0;
+            gap: 16px;
+        }
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-img {
+            width: 38px;
+            height: 38px;
+            border-radius: 999px;
+            overflow: hidden;
+            border: 1px solid #f1c40f;
+        }
+        .logo-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .logo-name {
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #f1c40f;
+        }
+        .nav-links {
+            display: flex;
+            gap: 16px;
+            font-size: 14px;
+        }
+        .btn-main {
+            background: #f1c40f;
+            color: #000;
+            border-radius: 999px;
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+        }
+        main { padding: 28px 0 40px; }
+        section { padding: 22px 0; }
+        h1, h2 { margin-bottom: 10px; }
+        h1 { font-size: 26px; color: #f1c40f; }
+        h2 { font-size: 20px; }
+        p { margin-bottom: 8px; color: #d0d0d0; }
+        .hero {
+            display: grid;
+            grid-template-columns: minmax(0, 3fr) minmax(0, 2.5fr);
+            gap: 24px;
+            align-items: center;
+        }
+        .hero-photo img {
+            width: 100%;
+            border-radius: 16px;
+            object-fit: cover;
+        }
+        footer {
+            border-top: 1px solid #262626;
+            padding: 16px 0;
+            text-align: center;
+            font-size: 12px;
+            color: #9c9c9c;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="nav">
+            <div class="nav-left">
+                <div class="logo-img">
+                    <img src="https://images.pexels.com/photos/7671165/pexels-photo-7671165.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Logo">
+                </div>
+                <div class="logo-name">THINGS FROM DUBAI</div>
+            </div>
+            <div class="nav-links">
+                <a href="#catalog">Catalog</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="https://t.me/martinos987" class="btn-main">Telegram</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero container">
+        <div>
+            <h1>Одежда из Дубая с доставкой</h1>
+            <p>Премиальные худи, футболки и костюмы из бутиков Дубая. Поможем подобрать, пришлём видео и доставим в твой город.</p>
+            <a href="https://t.me/martinos987" class="btn-main">Написать в Telegram</a>
+        </div>
+        <div class="hero-photo">
+            <img src="https://images.pexels.com/photos/6311579/pexels-photo-6311579.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Dubai fashion">
+        </div>
+    </section>
+
+    <section id="catalog" class="container">
+        <h2>Каталог</h2>
+        <div>
+            <img src="https://images.pexels.com/photos/7671166/pexels-photo-7671166.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Hoodie" style="width:32%;margin:4px;border-radius:8px;">
+            <img src="https://images.pexels.com/photos/7671265/pexels-photo-7671265.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="T-shirt" style="width:32%;margin:4px;border-radius:8px;">
+            <img src="https://images.pexels.com/photos/7671246/pexels-photo-7671246.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Tracksuit" style="width:32%;margin:4px;border-radius:8px;">
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        © 2025 Things from Dubai — All rights reserved · <a href="https://t.me/martinos987">Telegram</a>
+    </div>
+</footer>
+
+</body>
+</html>
